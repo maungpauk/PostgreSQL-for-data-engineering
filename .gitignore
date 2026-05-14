@@ -1,0 +1,5 @@
+/note_files
+/venv
+__pycache__/
+.env
+/dive_into_sql_rubenhtun
