@@ -1,6 +1,6 @@
 
 <h1 align="center">
-    <i>Basic SQL Commands</i>
+    <i>Basic SQL Data Types</i>
 </h1>
 <p align="center">
   <img width="10%" src="https://www.postgresql.org/media/img/about/press/elephant.png" alt="Path to Data Engineering: Notes from the Field">
@@ -108,5 +108,7 @@ applications that interact with the database. Standardized data types ensure con
 diverse platforms or services.
 
 ---
+
+
 
 **[↑ Up](/README.md)** | **[← Previous](./02-basic-sql-commands.md)** | **[Next →](/02_PostgreSQL-VSCode/04-connect-to-vscode.md)**
