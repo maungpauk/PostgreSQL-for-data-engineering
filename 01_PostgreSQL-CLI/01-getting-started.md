@@ -10,11 +10,11 @@
 </h3>
 
 
-## PostgreSQL Setup on Linux (wsl)
-I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data Engineering because it provides a native Linux environment on Windows. It enables seamless use of tools like Python, PostgreSQL, Airflow, and Bash. WSL improves compatibility, simplifies development workflows, and avoids dual-boot or virtual machines while maintaining high performance and flexibility. I have taken notes for [**Linux (WSL) setup**](https://github.com/maungpauk/path-to-data-engineer/blob/main/01-learning_notes/02-linux_setup_for_de.md).
+## PostgreSQL Setup on Linux (WSL)
+I am a Windows user, but I use the Windows Subsystem for Linux (WSL) for Data Engineering because it provides a native Linux environment on Windows. It enables seamless use of tools like Python, PostgreSQL, Airflow, and Bash. WSL improves compatibility, simplifies development workflows, and avoids dual-boot or virtual machines while maintaining high performance and flexibility. I have taken notes for [**Linux (WSL) setup**](https://github.com/maungpauk/path-to-data-engineer/blob/main/01-learning_notes/02-linux_setup_for_de.md).
 
 ### Step 1: PostgreSQL installation
-* Enter wsl linux and update
+* Enter the WSL Linux environment and update the system:
     ```bash
     sudo apt update && sudo apt upgrade -y
     ```
@@ -24,7 +24,7 @@ I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data En
     sudo apt install postgresql postgresql-contrib -y
     ```
 
-* Check PostgreSQL service is running
+* Check if the PostgreSQL service is running:
     ```bash
     sudo service postgresql status
     ```
@@ -33,13 +33,13 @@ I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data En
     ```bash
     sudo systemctl status postgresql
     ```
-* If PostgreSQL service is not started, run the following command
+* If the PostgreSQL service has not started, run the following command:
     ```bash
     sudo systemctl start postgresql
    ```
 
 ### Step 2: Access PostgreSQL and Create user
-* Access PostgreSQL (in wsl)
+* Access PostgreSQL (within WSL):
     ```bash
     sudo -i -u postgres
     ```
@@ -47,22 +47,22 @@ I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data En
         ```bash
         psql
         ```
-    * Now.. it is inside DB shell:
+    * You are now inside the database shell:
         ```bash
         postgres=#
         ```
-* Create Real Data Engineer User
+* Create a Data Engineer user:
     * in "psql"
     ```psql
-    CREATE USER de_user WITH PASSWORD 'strongpass'; # Creating own user name
-    ALTER USER de_user CREATEDB; # Create new user role
+    CREATE USER de_user WITH PASSWORD 'strongpass'; # Create a custom username
+    ALTER USER de_user CREATEDB; # Assign the CREATEDB role to the user
     ```
     * For example:
     ```psql
     CREATE USER maungpauk WITH PASSWORD 'p@s$w0rD123';
     ALTER USER maungpauk CREATEDB;
     ```
-*   Add user role
+*   Manage user roles:
     ```psql
     ALTER USER username WITH SUPERUSER;
     ALTER ROLE username SUPERUSER;
@@ -70,7 +70,7 @@ I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data En
     ```
 
 ### Step 3: Create database and schema
-* Create working database
+* Create a working database:
     ```sql
     CREATE DATABASE de_db OWNER user;
     ```
@@ -78,8 +78,7 @@ I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data En
     ```sql
     CREATE DATABASE de_db OWNER maungpauk;
     ```
-    Now, I have created my own database "de_db".
-    Then I have to quit to connect my own database.
+    Now that the database `de_db` has been created, exit the shell to connect to it.
 
     ```sql
     \q
@@ -88,8 +87,8 @@ I am a windows user but I am using Windows Subsystem for Linux (WSL) for Data En
     ```bash
     exit
     ```
-* Connect own database and create a schema
-    * Connect own database I created
+* Connect to your database and create a schema:
+    * Connect to the database you created in WSL:
       in wsl:
       ```bash
       psql -U user -d de_db -h localhost

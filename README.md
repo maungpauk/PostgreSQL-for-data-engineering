@@ -23,7 +23,7 @@
 ---
 
 ## Overview
-This repository hosts my **day‑by‑day notes** on learning PostgreSQL as a stepping stone toward becoming a
+This repository hosts my **day-by-day notes** on learning PostgreSQL as a stepping stone toward becoming a
 proficient data engineer. Each entry documents concepts, commands, and best practices that I discover while
 building small projects or testing ideas.
 
@@ -43,14 +43,14 @@ JSON handling, and performance tuning (indexes, MVCC, partitioning).
 | **Advanced SQL Capabilities** | Supports CTEs, window functions, recursive queries—powerful for complex transformations & analytics. |
 | **MVCC (Multi‑Version Concurrency Control)** | Enables concurrent read/write operations without locking, crucial for high‑throughput pipelines. |
 | **Rich Data Types** | Native JSON/JSONB handling and geospatial support (PostGIS) make it versatile for modern data stacks. |
-| **Open Source & Community‑Driven** | Free licensing, extensive documentation, and a large community reduce vendor lock‑in and provide quick problem solving. |
+| **Open Source & Community‑Driven** | Free licensing, extensive documentation, and a large community reduce vendor lock-in and provide quick problem-solving. |
 
 ---
 
 ## 🔹 Table of Contents:
 1.  [**Getting Started**](./01_PostgreSQL-CLI/01-getting-started.md)
-2.  [**Basic SQL commands for Database and Tables**](./01_PostgreSQL-CLI/02-basic-db_table_commands.md)
-3.  [**Knowing Data Types**](./01_PostgreSQL-CLI/03-data-types.md)
+2.  [**Basic SQL Commands for Databases and Tables**](./01_PostgreSQL-CLI/02-basic-db_table_commands.md)
+3.  [**Understanding Data Types**](./01_PostgreSQL-CLI/03-data-types.md)
 4.  [**Working with VS Code**](./02_PostgreSQL-VSCode/connect-to-vscode.md)
 
 ---
