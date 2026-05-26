@@ -326,4 +326,4 @@ relationships between tables, and performing administrative tasks such as renami
 
 ---
 
-**[↑ Up](/README.md)** | **[← Previous](./01-getting-started.md)** | **[Next →](./03-data-types.md)**
+**[↑ Up](/README.md)** | **[← Previous](/01_PostgreSQL-CLI/01-getting-started.md)** | **[Next →](/01_PostgreSQL-CLI/03-data-types.md)**

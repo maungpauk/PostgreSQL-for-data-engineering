@@ -111,4 +111,4 @@ diverse platforms or services.
 
 
 
-**[↑ Up](/README.md)** | **[← Previous](./02-basic-sql-commands.md)** | **[Next →](/02_PostgreSQL-VSCode/04-connect-to-vscode.md)**
+**[↑ Up](/README.md)** | **[← Previous](/01_PostgreSQL-CLI/02-basic-sql-commands.md)** | **[Next →](/02_PostgreSQL-VSCode/04-connect-to-vscode.md)**

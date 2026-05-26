@@ -48,10 +48,10 @@ JSON handling, and performance tuning (indexes, MVCC, partitioning).
 ---
 
 ## 🔹 Table of Contents:
-1.  [**Getting Started**](./01_PostgreSQL-CLI/01-getting-started.md)
-2.  [**Basic SQL Commands for Databases and Tables**](./01_PostgreSQL-CLI/02-basic-db_table_commands.md)
-3.  [**Understanding Data Types**](./01_PostgreSQL-CLI/03-data-types.md)
-4.  [**Working with VS Code**](./02_PostgreSQL-VSCode/connect-to-vscode.md)
+1.  [**Getting Started**](/01_PostgreSQL-CLI/01-getting-started.md)
+2.  [**Basic SQL Commands for Databases and Tables**](/01_PostgreSQL-CLI/02-basic-sql-commands.md)
+3.  [**Understanding Data Types**](/01_PostgreSQL-CLI/03-data-types.md)
+4.  [**Working with VS Code**](/02_PostgreSQL-VSCode/04-connect-to-vscode.md)
 
 ---
 

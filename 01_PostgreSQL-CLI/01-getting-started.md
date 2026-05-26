@@ -173,4 +173,4 @@ Using **WSL** provides a native Linux environment on Windows, which is the indus
 
 ---
 
-**[↑ Up](/README.md)** | **[← Previous](/README.md)** | **[Next →](./02-basic-sql-commands.md)**
+**[↑ Up](/README.md)** | **[← Previous](/README.md)** | **[Next →](/01_PostgreSQL-CLI/02-basic-sql-commands.md)**
